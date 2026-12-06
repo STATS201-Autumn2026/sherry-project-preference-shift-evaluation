@@ -1,0 +1,27 @@
+# STATS201 Final Project — dependencies for the two Colab notebooks.
+# Observed versions from the Method and Evaluation notebook's saved output.
+# The original GPU runtime was Google Colab, Tesla T4.
+# PyTorch in that runtime: 2.14.1+cu130 (recorded, not a verified pip release).
+# Install a PyTorch build compatible with your CUDA/runtime separately;
+# the original Colab notebook used its preinstalled PyTorch.
+# For an exact rerun, check the CUDA build and installed package versions.
+# This is a dependency inventory, not a fully resolved lockfile.
+transformers==4.57.1
+accelerate==1.16.0
+bitsandbytes==0.50.2
+huggingface_hub==0.36.2
+
+# Imported libraries without recorded version pins.
+pandas
+numpy
+matplotlib
+scipy
+requests
+tqdm
+ipython
+
+# google.colab.files is supplied by Google Colab, not listed as a pip dependency.
+# Run Data and Measurement first to regenerate STATS201_Data_Package.zip;
+# Method and Evaluation consumes that full package. The public HF release
+# contains aggregate results, not a complete substitute for the input ZIP.
+# RecBole Pop v1.2.1 source is fetched and checked by the notebook itself.
