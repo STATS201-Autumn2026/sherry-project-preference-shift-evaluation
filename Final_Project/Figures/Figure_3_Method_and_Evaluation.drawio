@@ -1,0 +1,69 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="figure3" name="Figure 3 - Method and Evaluation">
+    <mxGraphModel dx="1204" dy="709" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="740" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1.5;fontColor=#24364B;fontSize=19;fontFamily=Arial;align=left;verticalAlign=middle;spacing=8;fontStyle=1;" value="FIGURE 3  |  CONTROLLED RECOMMENDATION COMPARISON AND PAIRED EVALUATION" vertex="1">
+          <mxGeometry height="43" width="1130" x="35" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="gup74kvL0XbsZSP77y3I-30" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#0050ef;strokeColor=#001DBC;" target="10" value="">
+          <mxGeometry relative="1" x="0.0238" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="160" />
+              <mxPoint x="601" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2F8;strokeColor=#8FAFC6;strokeWidth=1.5;fontColor=#24364B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Shared evaluation setting&lt;/b&gt;&lt;br&gt;200 matched consumers  ·  62 Level-2 categories  ·  Top-5 ranked outputs" vertex="1">
+          <mxGeometry height="74" width="870" x="165" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#A6B6C6;strokeWidth=1.5;fontColor=#24364B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;GROUP A  ·  MostPop&lt;/b&gt;&lt;br&gt;&lt;br&gt;Population-level category frequency&lt;br&gt;1,843 independent reference consumers&lt;br&gt;&lt;br&gt;&lt;font color=&quot;#5C6F82&quot;&gt;Traditional non-personalized baseline&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="330" x="50" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="gup74kvL0XbsZSP77y3I-34" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#0050ef;strokeColor=#001DBC;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2F8;strokeColor=#7FA8C7;strokeWidth=1.5;fontColor=#24364B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;GROUP B  ·  Qwen2.5-7B&lt;/b&gt;&lt;br&gt;&lt;br&gt;Shared category catalog&lt;br&gt;&lt;b&gt;No individual consumer history&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font color=&quot;#5C6F82&quot;&gt;LLM without personalization&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="330" x="435" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="gup74kvL0XbsZSP77y3I-35" edge="1" parent="1" source="6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#0050ef;strokeColor=#001DBC;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F4EF;strokeColor=#6EA991;strokeWidth=1.5;fontColor=#24364B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;GROUP C  ·  Qwen2.5-7B&lt;/b&gt;&lt;br&gt;&lt;br&gt;Shared category catalog&lt;br&gt;&lt;b&gt;+ chronological consumer history&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font color=&quot;#5C6F82&quot;&gt;LLM with personalization&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="330" x="820" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="gup74kvL0XbsZSP77y3I-25" edge="1" parent="1" source="10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#0050ef;strokeColor=#001DBC;" target="5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gup74kvL0XbsZSP77y3I-31" edge="1" parent="1" source="10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#0050ef;strokeColor=#001DBC;" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gup74kvL0XbsZSP77y3I-32" edge="1" parent="1" source="10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#0050ef;strokeColor=#001DBC;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B8C9D8;strokeWidth=1.5;fontColor=#24364B;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;spacing=8;" value="Fixed LLM · prompt v1.2 · candidate order · 4-bit quantization · greedy decoding" vertex="1">
+          <mxGeometry height="36" width="680" x="260" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#A6B6C6;strokeWidth=1.5;fontColor=#24364B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Shared historical alignment metrics&lt;/b&gt;&lt;br&gt;Historical Precision@K (primary: @3)  ·  Hit@K  ·  Recall@K  |  K = 1, 3, 5" vertex="1">
+          <mxGeometry height="77" width="870" x="165" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2F8;strokeColor=#8FAFC6;strokeWidth=1.5;fontColor=#24364B;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Paired consumer-level comparisons&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#217B61&quot;&gt;&lt;b&gt;Primary: C − B (history-information contrast)&lt;/b&gt;&lt;/font&gt;   |   Secondary: C − A, A − B&lt;br&gt;10,000 stratified paired bootstrap resamples · 95% CI · paired t-tests · history-length heterogeneity" vertex="1">
+          <mxGeometry height="104" width="870" x="165" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#73869A;strokeWidth=2;" target="15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gup74kvL0XbsZSP77y3I-33" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#0050ef;strokeColor=#001DBC;" target="11">
+          <mxGeometry relative="1" x="-0.046" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
