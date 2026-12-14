@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="appendix-b-final" name="Appendix B">
+    <mxGraphModel dx="2048" dy="1870" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2048" pageHeight="1870" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e0" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="completed" target="test">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="test" target="data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1024" y="883" />
+              <mxPoint x="365.0" y="883" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="test" target="explain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="test" target="predict">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1024" y="883" />
+              <mxPoint x="1683.0" y="883" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="data" target="causal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="explain" target="optimization">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="predict" target="frontier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="causal" target="cycle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="365.0" y="1444" />
+              <mxPoint x="1024" y="1444" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e31" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="optimization" target="cycle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#627386;strokeWidth=3;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="frontier" target="cycle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1683.0" y="1444" />
+              <mxPoint x="1024" y="1444" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="title" value="From Standardized Evaluation to Future Recommendation Research" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=43;fontStyle=1;spacing=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="36" y="22" width="1976" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Appendix B | Research roadmap" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=33;fontStyle=1;spacing=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="36" y="91" width="1976" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="completed" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#f2f4f6;strokeColor=#9ca8b3;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="147" y="160" width="1754" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-title" value="Completed: standardized historical evaluation" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=31;fontStyle=1;spacing=0;" vertex="1" parent="completed" connectable="0">
+          <mxGeometry x="12" y="18.0" width="1730" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-line-0" value="Draft → Final: Recommendation failure prediction → Standardized recommendation evaluation" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="completed" connectable="0">
+          <mxGeometry x="14" y="72.0" width="1726" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-line-1" value="200 consumers | 62 categories | Historical Precision@3" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="completed" connectable="0">
+          <mxGeometry x="14" y="104.0" width="1726" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-line-2" value="MostPop 23.67% | Qwen without history 6.33% | Qwen with history 89.33%" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="completed" connectable="0">
+          <mxGeometry x="14" y="136.0" width="1726" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-line-3" value="Better behavioral measurement did not reliably improve the earlier predictor." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="completed" connectable="0">
+          <mxGeometry x="14" y="168.0" width="1726" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-line-4" value="Historical alignment only; future prediction remains untested." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="completed" connectable="0">
+          <mxGeometry x="14" y="200.0" width="1726" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="test" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#e6f2e8;strokeColor=#8aad91;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="147" y="465" width="1754" height="388" as="geometry" />
+        </mxCell>
+        <mxCell id="test-title" value="Next feasible frontier test: chronological holdout" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=31;fontStyle=1;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="12" y="19.0" width="1730" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-0" value="Qwen2.5-7B-Instruct: select recent distinct categories first; fill remaining slots by recency." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="73.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-1" value="Baselines: fixed recent-history Qwen and MostPop (pre-cutoff reference data only)." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="110.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-2" value="Fixed cases: original consumers with ≥2 interactions; hold out final 20% (rounded up); same 62 categories." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="147.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-3" value="Budget: ≤10 history interactions, ≤4,096 input / 128 output tokens and one inference per LLM per case." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="184.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-4" value="Metrics: held-out Precision@3 and Hit@3 (%, higher is better); score against held-out categories." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="221.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-5" value="Adopt if Precision@3 gains ≥2 pp over fixed-history Qwen, paired 95% CI entirely above 0, and Hit@3 does not decline." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="258.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-6" value="Otherwise retain the strongest validated baseline or revisit measurement and design." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="295.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="test-line-7" value="Next step: YS + SZ freeze cases, audit leakage and rerun the existing notebooks on the same model setup." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;spacing=0;" vertex="1" parent="test" connectable="0">
+          <mxGeometry x="14" y="332.0" width="1726" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#e6f0fa;strokeColor=#8aaccc;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="52" y="915" width="626" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="data-title" value="1. Data and Measurement" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=30;fontStyle=1;spacing=0;" vertex="1" parent="data" connectable="0">
+          <mxGeometry x="12" y="32.5" width="602" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="data-line-0" value="Add prices and consumer reviews." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="data" connectable="0">
+          <mxGeometry x="14" y="86.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="data-line-1" value="Measure diversity and novelty." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="data" connectable="0">
+          <mxGeometry x="14" y="121.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="data-line-2" value="Check coverage, data quality and leakage." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="data" connectable="0">
+          <mxGeometry x="14" y="156.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="explain" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#e6f0fa;strokeColor=#8aaccc;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="711" y="915" width="626" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="explain-title" value="2. Explanation" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=30;fontStyle=1;spacing=0;" vertex="1" parent="explain" connectable="0">
+          <mxGeometry x="12" y="32.5" width="602" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="explain-line-0" value="Compare information inputs." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="explain" connectable="0">
+          <mxGeometry x="14" y="86.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="explain-line-1" value="Examine consumer heterogeneity." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="explain" connectable="0">
+          <mxGeometry x="14" y="121.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="explain-line-2" value="Test subgroup differences." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="explain" connectable="0">
+          <mxGeometry x="14" y="156.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="predict" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#e6f0fa;strokeColor=#8aaccc;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="915" width="626" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="predict-title" value="3. Prediction" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=30;fontStyle=1;spacing=0;" vertex="1" parent="predict" connectable="0">
+          <mxGeometry x="12" y="32.5" width="602" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="predict-line-0" value="Validate on temporally held-out purchases." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="predict" connectable="0">
+          <mxGeometry x="14" y="86.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="predict-line-1" value="Compare predictive performance." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="predict" connectable="0">
+          <mxGeometry x="14" y="121.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="predict-line-2" value="Report uncertainty and robustness." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="predict" connectable="0">
+          <mxGeometry x="14" y="156.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="causal" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#e6f0fa;strokeColor=#8aaccc;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="52" y="1190" width="626" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="causal-title" value="4. Causal Inference" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=30;fontStyle=1;spacing=0;" vertex="1" parent="causal" connectable="0">
+          <mxGeometry x="12" y="32.5" width="602" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="causal-line-0" value="Randomize access to consented information." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="causal" connectable="0">
+          <mxGeometry x="14" y="86.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="causal-line-1" value="Measure actual consumer decisions." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="causal" connectable="0">
+          <mxGeometry x="14" y="121.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="causal-line-2" value="Distinguish prediction from causal effects." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="causal" connectable="0">
+          <mxGeometry x="14" y="156.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#e6f0fa;strokeColor=#8aaccc;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="711" y="1190" width="626" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization-title" value="5. Optimization" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=30;fontStyle=1;spacing=0;" vertex="1" parent="optimization" connectable="0">
+          <mxGeometry x="12" y="32.5" width="602" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization-line-0" value="Balance quality, privacy and cost." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="optimization" connectable="0">
+          <mxGeometry x="14" y="86.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization-line-1" value="Compare cookie-consent-aware policies." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="optimization" connectable="0">
+          <mxGeometry x="14" y="121.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization-line-2" value="Minimize unnecessary personal data use." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="optimization" connectable="0">
+          <mxGeometry x="14" y="156.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="frontier" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#e6f0fa;strokeColor=#8aaccc;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="1190" width="626" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="frontier-title" value="6. Frontier Methods" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=30;fontStyle=1;spacing=0;" vertex="1" parent="frontier" connectable="0">
+          <mxGeometry x="12" y="32.5" width="602" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="frontier-line-0" value="Explore RL and LLM-based agents." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="frontier" connectable="0">
+          <mxGeometry x="14" y="86.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="frontier-line-1" value="Explore robotic shopping assistants with Team 2." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="frontier" connectable="0">
+          <mxGeometry x="14" y="121.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="frontier-line-2" value="Assess relevance, task success and human effort." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;spacing=0;" vertex="1" parent="frontier" connectable="0">
+          <mxGeometry x="14" y="156.5" width="598" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="cycle" value="" style="rounded=1;arcSize=36;absoluteArcSize=1;whiteSpace=wrap;html=1;fillColor=#f2f4f6;strokeColor=#9ca8b3;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="147" y="1475" width="1754" height="295" as="geometry" />
+        </mxCell>
+        <mxCell id="cycle-title" value="Return to the scientific advance cycle" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=31;fontStyle=1;spacing=0;" vertex="1" parent="cycle" connectable="0">
+          <mxGeometry x="12" y="42.5" width="1730" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="cycle-line-0" value="Design → Implement → Test → Compare → Revise | Evidence guides the next iteration" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="cycle" connectable="0">
+          <mxGeometry x="14" y="96.5" width="1726" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="cycle-line-1" value="SDG 9.5: research and technological capability | Beneficiaries: consumers and platform analysts" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="cycle" connectable="0">
+          <mxGeometry x="14" y="135.5" width="1726" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="cycle-line-2" value="Project indicator: held-out Precision@3 under a fixed personal-information budget." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="cycle" connectable="0">
+          <mxGeometry x="14" y="174.5" width="1726" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="cycle-line-3" value="Trade-off: relevance vs. data exposure and cost | Uncertainty: offline results may not generalize to real choices." style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;spacing=0;" vertex="1" parent="cycle" connectable="0">
+          <mxGeometry x="14" y="213.5" width="1726" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Green: immediate proposed test | Blue: longer-term research directions (not yet tested)" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;rounded=0;strokeColor=none;fillColor=none;fontColor=#172331;fontFamily=DejaVu Sans;fontSize=26;fontStyle=1;spacing=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="40" y="1796" width="1968" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
